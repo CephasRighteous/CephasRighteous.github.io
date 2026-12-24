@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore CRighteous Studio's creative services, from YouTube thumbnails to logos and social graphics.">
+  <title>CRighteous Studio | Digital Design Services</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101117;--panel:#191b24;--line:#30323e;--text:#f4f3f8;--muted:#b4b5c5;--accent:#b9a1ff;--green:#63e6a7}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55}a{color:inherit}button,input{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{border-bottom:1px solid var(--line);background:#14151c}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0}.brand{display:flex;align-items:center;gap:11px;font-size:1.15rem;font-weight:800;text-decoration:none;letter-spacing:-.04em}.mark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#c0a6ff,#7354e8);color:#171125;font-weight:900}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{text-decoration:none;color:var(--muted);font-size:.92rem;font-weight:600}.navlinks a:hover{color:white}
+    .hero{position:relative;overflow:hidden;padding:68px 0 56px;background:radial-gradient(ellipse at 80% 15%,#302252 0%,transparent 46%),radial-gradient(ellipse at 0% 100%,#172c31 0%,transparent 43%)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:34px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 14px #63e6a777}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.55rem,6vw,5rem);line-height:1.04;letter-spacing:-.065em;margin:16px 0 20px}h1 span{color:var(--accent)}.intro{max-width:580px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:12px 19px;text-decoration:none;font-weight:750;cursor:pointer;transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--green);color:#10271b}.secondary{background:#252532;color:var(--text);border:1px solid #414153}.hero-art{width:100%;max-width:410px;justify-self:end;filter:drop-shadow(0 18px 25px #0005)}
+    .services{padding:48px 0 56px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:23px}.section-head h2,.contact h2{font-size:clamp(1.8rem,3.5vw,2.65rem);letter-spacing:-.05em;line-height:1.15}.section-head p,.contact p{color:var(--muted);margin-top:8px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--panel);display:flex;flex-direction:column}.art{aspect-ratio:2.2;overflow:hidden;background:#22232c}.art svg{display:block;width:100%;height:100%}.card-body{padding:21px;display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:10px}.tag{font-size:.7rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);background:#302843;border-radius:20px;padding:4px 10px}.card h3{font-size:1.5rem;letter-spacing:-.035em;line-height:1.2}.card p{color:var(--muted);font-size:.96rem}.card .btn{margin-top:auto;background:#292637;color:#e6ddff;border:1px solid #443b5b}.contact{border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:20px;background:linear-gradient(120deg,#20252b,#28213a);flex-wrap:wrap}.footer{padding:20px 0 30px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.text-btn{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:5px}
+    dialog{width:min(440px,calc(100% - 32px));background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:24px}dialog::backdrop{background:#000a}dialog h2{letter-spacing:-.04em}dialog p{color:var(--muted);margin:10px 0}dialog label{display:block;margin-top:15px;font-weight:600}dialog input{width:100%;padding:11px;border-radius:9px;background:#101117;color:white;border:1px solid var(--line);margin-top:6px}.error{color:#ffadad;font-size:.9rem}
+    @media(max-width:700px){.hero{padding:42px 0}.hero-grid{grid-template-columns:1fr}.hero-art{max-width:300px;justify-self:center}.grid{grid-template-columns:1fr}.navlinks{gap:12px}.section-head{display:block}.wrap{width:min(100% - 28px,1120px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="top"><nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="mark">C</span> CRighteous Studio</a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#contact">Contact</a><button class="btn primary fiverr">Visit Fiverr ↗</button></div>
+  </nav></header>
+  <main id="home">
+    <section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow"><span class="dot"></span> Creative design services</div>
+        <h1>Design that gets <span>noticed.</span></h1>
+        <p class="intro">Explore custom thumbnails, logos, and social graphics for creators and brands. Find the right design service for your next project.</p>
+        <div class="actions"><a class="btn primary" href="#services">Explore services ↓</a><button class="btn secondary fiverr">Visit Fiverr ↗</button></div>
+      </div>
+      <svg class="hero-art" viewBox="0 0 400 300" role="img" aria-label="Illustration of layered creative design boards">
+        <defs><linearGradient id="board" x2="1" y2="1"><stop stop-color="#aa86ff"/><stop offset="1" stop-color="#573bc2"/></linearGradient></defs>
+        <g transform="rotate(9 210 145)"><rect x="77" y="47" width="265" height="206" rx="18" fill="#2b293d" stroke="#6c5e94" stroke-width="2"/><path d="M77 77h265" stroke="#6c5e94"/><g fill="#bda7ff"><circle cx="94" cy="62" r="4"/><circle cx="108" cy="62" r="4"/><circle cx="122" cy="62" r="4"/></g></g>
+        <g transform="rotate(-8 185 150)"><rect x="48" y="61" width="265" height="199" rx="17" fill="url(#board)"/><rect x="64" y="77" width="233" height="154" rx="11" fill="#201936"/><circle cx="235" cy="119" r="25" fill="#ffcf70"/><path d="M65 217l63-77 49 54 38-43 82 80H65z" fill="#7960dc"/><path d="M65 231l75-52 52 38 49-31 56 45z" fill="#61dba8"/></g>
+        <g fill="#e8dbff"><path d="M343 26l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M34 174l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+      </svg>
+    </div></section>
+    <section class="services wrap" id="services"><div class="section-head"><div><div class="eyebrow">The service collection</div><h2>Digital design services</h2><p>Browse the options and visit Fiverr to discuss your project.</p></div></div>
+      <div class="grid">
+        <article class="card"><div class="art"><svg viewBox="0 0 520 236" role="img" aria-label="Sample bold video thumbnail illustration">
+          <defs><linearGradient id="thumb" x2="1" y2="1"><stop stop-color="#fa6242"/><stop offset="1" stop-color="#831f61"/></linearGradient></defs>
+          <rect width="520" height="236" fill="url(#thumb)"/><g stroke="#ffbd7155" stroke-width="14"><path d="M270 118L100 0M270 118L200 0M270 118L360 0M270 118L520 20M270 118L520 120M270 118L520 230M270 118L200 236M270 118L30 236M270 118L0 65"/></g>
+          <g transform="rotate(-5 150 120)" font-family="Arial,sans-serif" font-weight="900" fill="#fff4cd" stroke="#6c213c" stroke-width="3" paint-order="stroke"><text x="35" y="111" font-size="43">LEVEL</text><text x="35" y="164" font-size="56">UP!</text></g>
+          <rect x="305" y="42" width="159" height="152" rx="30" fill="#302042" stroke="#ffcd75" stroke-width="5" transform="rotate(8 384 118)"/><path d="M365 84l60 35-60 35z" fill="#ffcd75"/>
+        </svg></div><div class="card-body"><span class="tag">Content creation</span><h3>YouTube Thumbnails</h3><p>Bold, readable thumbnail designs tailored to your video topic and channel style.</p><button class="btn fiverr">Order on Fiverr ↗</button></div></article>
+        <article class="card"><div class="art"><svg viewBox="0 0 520 236" role="img" aria-label="Sample geometric logo on stationery">
+          <rect width="520" height="236" fill="#c9c0f3"/><g transform="rotate(-8 260 118)"><rect x="91" y="28" width="338" height="180" rx="12" fill="#f6f2ff"/><path d="M236 60l41 24v47l-41 24-41-24V84z" fill="#6749cb"/><path d="M236 60v47l41 24V84z" fill="#a388ff"/><path d="M195 84l41 23v48l-41-24z" fill="#3d2887"/><text x="294" y="113" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#302356">FORM</text><text x="295" y="133" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#6749cb">STUDIO</text></g>
+        </svg></div><div class="card-body"><span class="tag">Brand identity</span><h3>Logo Design</h3><p>Distinctive logo concepts for businesses, personal brands, and creative projects.</p><button class="btn fiverr">Order on Fiverr ↗</button></div></article>
+        <article class="card"><div class="art"><svg viewBox="0 0 520 236" role="img" aria-label="Sample social media graphic layouts">
+          <rect width="520" height="236" fill="#79cbb8"/><g transform="rotate(-9 173 118)"><rect x="74" y="23" width="191" height="190" rx="10" fill="#143e3a"/><circle cx="170" cy="89" r="40" fill="#f5cc83"/><path d="M98 141h141v9H98zm0 18h96v6H98z" fill="#d7f6e9"/></g><g transform="rotate(8 343 118)"><rect x="267" y="29" width="151" height="180" rx="10" fill="#f5ebcd"/><path d="M288 133l45-80 60 80z" fill="#e07956"/><path d="M288 151h105v7H288zm0 15h72v5h-72z" fill="#426758"/></g>
+        </svg></div><div class="card-body"><span class="tag">Social media</span><h3>Social Media Graphics</h3><p>Branded posts and story graphics for announcements, promotions, and everyday content.</p><button class="btn fiverr">Order on Fiverr ↗</button></div></article>
+        <article class="card"><div class="art"><svg viewBox="0 0 520 236" role="img" aria-label="Sample wide channel banner design">
+          <defs><linearGradient id="banner" x2="1" y2="1"><stop stop-color="#263b76"/><stop offset="1" stop-color="#865be1"/></linearGradient></defs><rect width="520" height="236" fill="#a6b1eb"/><g transform="rotate(-3 260 118)"><rect x="35" y="48" width="450" height="141" rx="14" fill="url(#banner)"/><path d="M320 48l-55 141h47l60-141zm76 0l-58 141h25l62-141z" fill="#b4a2ff" opacity=".7"/><text x="65" y="119" font-family="Arial,sans-serif" font-weight="900" font-size="31" fill="white">CHANNEL</text><text x="66" y="146" font-family="Arial,sans-serif" font-weight="700" font-size="17" letter-spacing="4" fill="#dcd1ff">BANNER</text></g>
+        </svg></div><div class="card-body"><span class="tag">Channel branding</span><h3>Banner Design</h3><p>Custom channel headers and promotional banners sized for your intended platform.</p><button class="btn fiverr">Order on Fiverr ↗</button></div></article>
+      </div>
+    </section>
+    <section class="wrap" id="contact"><div class="contact"><div><h2>Have a project in mind?</h2><p>Visit our Fiverr profile to start a conversation about the design you need.</p></div><button class="btn primary fiverr">Contact on Fiverr ↗</button></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> CRighteous Studio</span><button class="text-btn" id="settings">Set Fiverr link</button></footer>
+  <dialog id="linkDialog"><form id="linkForm"><h2>Set your Fiverr link</h2><p>Enter your Fiverr profile or gig URL. This setting is saved in this browser when available. For a published site, also set the URL in the page's FIVERR_PROFILE_URL setting.</p><label for="profile">Fiverr URL</label><input id="profile" type="url" placeholder="https://www.fiverr.com/yourname" required><p class="error" id="error" hidden></p><div class="actions"><button class="btn primary" type="submit">Save link</button><button class="btn secondary" type="button" id="cancel">Cancel</button></div></form></dialog>
+  <script>
+    // Set your public Fiverr profile or gig URL here before publishing.
+    const FIVERR_PROFILE_URL = '';
+    const dialog = document.getElementById('linkDialog');
+    const profile = document.getElementById('profile');
+    const error = document.getElementById('error');
+    function validFiverr(value){try{const u=new URL(value);return u.protocol==='https:' && (u.hostname==='fiverr.com'||u.hostname==='www.fiverr.com') && u.pathname.length>1;}catch{return false;}}
+    function savedLink(){try{return localStorage.getItem('crighteousFiverr')||'';}catch{return '';}}
+    let link=validFiverr(FIVERR_PROFILE_URL)?FIVERR_PROFILE_URL:savedLink();
+    function settings(){profile.value=link||'';error.hidden=true;dialog.showModal();}
+    document.querySelectorAll('.fiverr').forEach(b=>b.addEventListener('click',()=>{if(validFiverr(link)){window.open(link,'_blank','noopener,noreferrer');}else{settings();}}));
+    document.getElementById('settings').addEventListener('click',settings);
+    document.getElementById('cancel').addEventListener('click',()=>dialog.close());
+    document.getElementById('linkForm').addEventListener('submit',e=>{e.preventDefault();if(!validFiverr(profile.value.trim())){error.textContent='Enter an HTTPS Fiverr profile or gig URL.';error.hidden=false;return;}link=profile.value.trim();try{localStorage.setItem('crighteousFiverr',link);}catch{}dialog.close();});
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
